@@ -11,7 +11,7 @@ Hi there! I'm Yusuf, a Forward Deployed Engineer at Freya, where we're building 
 - I love traveling, exploring and having new experiences.
 - I've built a [**VS Code extension**](https://marketplace.visualstudio.com/items?itemName=YusufDanis.hidden-character-detector) to identify problematic hidden characters.
 - I've developed a [**tool**](https://github.com/yusufdanis/book-indexer)  that automates book index creation.
-- I've created a [**macOS utility**](https://github.com/yusufdanis/book-indexer) that helps organize project folders with developer icons.
+- I've created a [**macOS utility**](https://github.com/yusufdanis/mkdevdir) that helps organize project folders with developer icons.
 
 ---
 
